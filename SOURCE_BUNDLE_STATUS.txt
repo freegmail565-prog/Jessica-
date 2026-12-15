@@ -1,0 +1,4 @@
+JESSICA AI PHASE 1–8 SOURCE BUNDLE
+Status: Source bundle generated; Android build not executed.
+Do not treat as a verified or production-ready APK.
+Review permissions, provider credentials, privacy policy, and Android version behavior before release.

@@ -1,0 +1,3 @@
+# Copy to local.properties. Set your real Android SDK path and Gemini API key.
+sdk.dir=/YOUR/ANDROID/SDK/PATH
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
